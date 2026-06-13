@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis | Online Plant Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="logo">Blooming Oasis</div>
+            <div id="datetime-display" class="datetime-display"></div>
+        </div>
+        <nav class="navbar">
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Bring Nature Indoors</h1>
+                <p>Discover the perfect plants to breathe life into your space.</p>
+                <a href="#products" class="btn">Shop Now</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section container">
+            <h2>About Blooming Oasis</h2>
+            <p>Welcome to Blooming Oasis, your premier destination for lush, vibrant houseplants. We believe that everyone deserves a touch of green in their lives. Our expertly curated selection ranges from low-maintenance succulents to exotic tropicals, ensuring you find the perfect companion for your home or office.</p>
+        </section>
+
+        <section class="matchmaker-section container" id="matchmaker">
+            <h2>Plant Matchmaker</h2>
+            <p>Use our smart recommendation engine to find a plant that fits your lifestyle.</p>
+            <form id="plant-maker-form" class="quiz-form">
+                <div class="form-group">
+                    <label for="sunlight">Sunlight Availability:</label>
+                    <select id="sunlight">
+                        <option value="low">Low Light</option>
+                        <option value="bright">Bright Indirect</option>
+                        <option value="direct">Direct Sun</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="maintenance">Maintenance Level:</label>
+                    <select id="maintenance">
+                        <option value="low">Low Maintenance (Forgetful waterer)</option>
+                        <option value="medium">Medium Maintenance (Weekly check-in)</option>
+                        <option value="high">High Maintenance (Daily care)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="pets">Pet Friendly?</label>
+                    <select id="pets">
+                        <option value="yes">Yes, needs to be safe</option>
+                        <option value="no">No pets</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Find My Match</button>
+            </form>
+            <div id="match-result" class="match-result hidden">
+                </div>
+        </section>
+
+        <section id="products" class="products-section container">
+            <h2>Popular Houseplants</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcGik4cRrOvxpoicc0PWX6R9xhgEaG4epB7dAZ9_X-Fg&s=10" alt="Monstera">
+                    <h3>Monstera Deliciosa</h3>
+                    <p>$35.00</p>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDfS3ZQfbz25kY-GDkV6FYMxrBosUqciaWHXcV9QDIrw&s=10" alt="Snake Plant">
+                    <h3>Snake Plant</h3>
+                    <p>$25.00</p>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ04iXtIcHz1KKAuKqL_gLnfjDbkA735z7CCwwTDQ-7og&s=10" alt="Pothos">
+                    <h3>Golden Pothos</h3>
+                    <p>$18.00</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="collections-section container">
+            <h2>Curated Collections</h2>
+            <div class="grid-2">
+                <div class="collection-card">
+                    <h3>The Beginner's Bundle</h3>
+                    <p>Hard-to-kill plants for new plant parents.</p>
+                </div>
+                <div class="collection-card">
+                    <h3>The Pet-Safe Jungle</h3>
+                    <p>Non-toxic varieties safe for furry friends.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="care-guides container">
+            <h2>Plant Care Guides</h2>
+            <div class="grid-3">
+                <div class="card guide-card">
+                    <h3>Watering 101</h3>
+                    <p>Learn how to check soil moisture and avoid overwatering.</p>
+                    <a href="#">Read Guide &rarr;</a>
+                </div>
+                <div class="card guide-card">
+                    <h3>Repotting Basics</h3>
+                    <p>When and how to upgrade your plant's home.</p>
+                    <a href="#">Read Guide &rarr;</a>
+                </div>
+                <div class="card guide-card">
+                    <h3>Lighting Guide</h3>
+                    <p>Decoding "bright indirect light" and other terms.</p>
+                    <a href="#">Read Guide &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="collage-section container">
+            <h2>Plant Gallery</h2>
+            <div class="masonry-collage">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Plant Room" class="tall">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ04iXtIcHz1KKAuKqL_gLnfjDbkA735z7CCwwTDQ-7og&s=10" alt="Succulents">
+                <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=400&q=80" alt="Cactus">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDfS3ZQfbz25kY-GDkV6FYMxrBosUqciaWHXcV9QDIrw&s=10" alt="Tropical Plant" class="wide">
+                <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=400&q=80" alt="Hanging Plant">
+                <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=400&q=80" alt="Cactus">
+                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ04iXtIcHz1KKAuKqL_gLnfjDbkA735z7CCwwTDQ-7og&s=10" alt="Succulents">
+                  <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&fit=crop&w=400&q=80" alt="Hanging Plant">
+            </div>
+        </section>
+
+        <section class="membership-section container">
+            <button class="collapsible-btn" id="membership-btn">
+                <span>Join The Oasis Club Membership</span>
+                <i class="fas fa-chevron-down icon"></i>
+            </button>
+            <div class="collapsible-content" id="membership-content">
+                <div class="content-inner">
+                    <h3>Unlock Exclusive Perks</h3>
+                    <p>Get 15% off all orders, free shipping, and early access to rare plant restocks. Join our community of plant lovers today!</p>
+                    <ul class="perks-list">
+                        <li><i class="fas fa-check-circle"></i> Free Standard Shipping</li>
+                        <li><i class="fas fa-check-circle"></i> Monthly Care Workshops</li>
+                        <li><i class="fas fa-check-circle"></i> 1-on-1 Plant Diagnostics</li>
+                    </ul>
+                    <a href="#" class="btn outline-btn">Sign Up Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="premium-footer">
+        <div class="footer-top container">
+            <div class="footer-grid">
+                
+                <div class="footer-col brand-col">
+                    <h2 class="footer-logo">Blooming Oasis</h2>
+                    <p class="footer-bio">Elevating your indoor spaces with premium, hand-selected greenery. We bring the calming power of nature directly to your doorstep.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email for 10% off" required>
+                        <button type="submit" class="btn-subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Shop Plants</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="index.html#matchmaker">Plant Matchmaker</a></li>
+                        <li><a href="#">Corporate Gifting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Plant Care Guides</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#" class="whatsapp-link"><i class="fab fa-whatsapp"></i> Message on WhatsApp</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Join The Community</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <div class="podcast-promo">
+                        <span class="podcast-title">Listen to our Plant Care Podcast</span>
+                        <div class="podcast-badges">
+                            <a href="#" class="podcast-badge apple-podcast">
+                                <i class="fas fa-podcast"></i> Apple Podcasts
+                            </a>
+                            <a href="#" class="podcast-badge spotify-podcast">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <p class="copyright">&copy; 2026 Blooming Oasis. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

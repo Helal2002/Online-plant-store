@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monstera Deliciosa | Blooming Oasis</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="logo">Blooming Oasis</div>
+            <div id="datetime-display" class="datetime-display"></div>
+        </div>
+        <nav class="navbar">
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html" class="active">Product</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="breadcrumb container">
+            <a href="index.html">Home</a> &gt; <a href="#">Indoor Plants</a> &gt; <span>Monstera Deliciosa</span>
+        </div>
+
+        <section class="product-detail-section container grid-2">
+            
+            <div class="product-media">
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/pRbi0zF8U4o?si=NVxmLUjqERRG3jod" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="video-badge"><i class="fas fa-play-circle"></i> Watch Care Guide</div>
+                </div>
+                <div class="thumbnail-gallery">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDfS3ZQfbz25kY-GDkV6FYMxrBosUqciaWHXcV9QDIrw&s=10" class="active-thumb" alt="Monstera front">
+                    <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=150&q=80" alt="Monstera leaf close up">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcGik4cRrOvxpoicc0PWX6R9xhgEaG4epB7dAZ9_X-Fg&s=10" alt="Monstera in room">
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1>Monstera Deliciosa</h1>
+                <p class="price">$35.00 - $65.00</p>
+                <p class="description">Famous for its natural leaf holes (fenestrations), the Monstera Deliciosa is a stunning, fast-growing tropical plant that brings instant jungle vibes to any indoor space.</p>
+                
+                <div class="form-group options-group">
+                    <label for="plant-size"><strong>Select Plant Size:</strong></label>
+                    <select id="plant-size">
+                        <option value="small">Small (4" Nursery Pot) - $35.00</option>
+                        <option value="medium" selected>Medium (6" Nursery Pot) - $45.00</option>
+                        <option value="large">Large (8" Nursery Pot) - $65.00</option>
+                    </select>
+                </div>
+
+                <div class="addons-section">
+                    <strong>Complete Your Setup (Add-ons):</strong>
+                    <label class="addon-checkbox">
+                        <input type="checkbox" name="addon-pot" value="15.00">
+                        <span class="addon-text">Add Ceramic Pot (+ $15.00)</span>
+                    </label>
+                    <label class="addon-checkbox">
+                        <input type="checkbox" name="addon-stand" value="25.00">
+                        <span class="addon-text">Add Mid-Century Wooden Stand (+ $25.00)</span>
+                    </label>
+                </div>
+
+                <div class="cart-action">
+                    <div class="quantity-selector">
+                        <button type="button">-</button>
+                        <input type="number" value="1" min="1" max="10">
+                        <button type="button">+</button>
+                    </div>
+                    <button class="btn add-to-cart-btn"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="plant-specs-section container">
+            <h2>Plant Care & Information</h2>
+            <div class="grid-4 spec-grid">
+                <div class="spec-card">
+                    <i class="fas fa-sun spec-icon"></i>
+                    <h3>Light Required</h3>
+                    <p>Bright, indirect sunlight. Can tolerate medium light, but growth will be slower.</p>
+                </div>
+                <div class="spec-card">
+                    <i class="fas fa-tint spec-icon"></i>
+                    <h3>Watering</h3>
+                    <p>Water every 1-2 weeks. Allow the potting soil to dry out completely between waterings.</p>
+                </div>
+                <div class="spec-card">
+                    <i class="fas fa-paw spec-icon warning"></i>
+                    <h3>Toxicity Level</h3>
+                    <p><strong>Toxic to pets.</strong> Keep out of reach of cats and dogs to prevent stomach irritation.</p>
+                </div>
+                <div class="spec-card">
+                    <i class="fas fa-seedling spec-icon"></i>
+                    <h3>Repotting</h3>
+                    <p>Repot every 18-24 months in spring. Prefers a well-draining, chunky soil mix.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="plant-tips-section container">
+            <h2>Plant Parent Tips & Experiences</h2>
+            <p class="text-center" style="margin-bottom: 30px;">See how others are styling and caring for their Monsteras!</p>
+            
+            <div class="review-list">
+                <div class="review-card">
+                    <div class="review-avatar">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah J.">
+                    </div>
+                    <div class="review-content">
+                        <div class="review-header">
+                            <h4>Sarah J.</h4>
+                            <span class="date">May 12, 2026</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>This plant grew so fast! I highly recommend putting it near an East-facing window. I added a moss pole after 3 months, and the leaves got huge.</p>
+                        <div class="review-photos">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDfS3ZQfbz25kY-GDkV6FYMxrBosUqciaWHXcV9QDIrw&s=10" alt="Sarah's Plant">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-avatar">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Marcus T.">
+                    </div>
+                    <div class="review-content">
+                        <div class="review-header">
+                            <h4>Marcus T.</h4>
+                            <span class="date">April 28, 2026</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                        <p>Beautiful plant, arrived perfectly packaged. Just a warning for pet owners: keep it elevated! My cat tried to nibble it, so I had to buy the wooden plant stand to keep it out of reach.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="leave-review-form">
+                <h3>Share Your Care Tip</h3>
+                <form>
+                    <textarea placeholder="Share your experience or care advice..." rows="4"></textarea>
+                    <button class="btn outline-btn" type="button">Submit Tip</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+  <footer class="premium-footer">
+        <div class="footer-top container">
+            <div class="footer-grid">
+                
+                <div class="footer-col brand-col">
+                    <h2 class="footer-logo">Blooming Oasis</h2>
+                    <p class="footer-bio">Elevating your indoor spaces with premium, hand-selected greenery. We bring the calming power of nature directly to your doorstep.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email for 10% off" required>
+                        <button type="submit" class="btn-subscribe"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="product.html">Shop Plants</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="index.html#matchmaker">Plant Matchmaker</a></li>
+                        <li><a href="#">Corporate Gifting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Plant Care Guides</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#" class="whatsapp-link"><i class="fab fa-whatsapp"></i> Message on WhatsApp</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Join The Community</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    
+                    <div class="podcast-promo">
+                        <span class="podcast-title">Listen to our Plant Care Podcast</span>
+                        <div class="podcast-badges">
+                            <a href="#" class="podcast-badge apple-podcast">
+                                <i class="fas fa-podcast"></i> Apple Podcasts
+                            </a>
+                            <a href="#" class="podcast-badge spotify-podcast">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <p class="copyright">&copy; 2026 Blooming Oasis. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
